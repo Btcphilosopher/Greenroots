@@ -1,0 +1,6 @@
+{
+  "name": "GREENROOTS",
+  "description": "Premium modern garden centre, plant catalogue, gardening assistant and e-commerce platform redesigned for 2030.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
